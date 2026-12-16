@@ -42,7 +42,7 @@ FEATURED_MODELS = (
     "blockrun/xai/grok-4.3",
     "blockrun/zai/glm-5.2",
     "blockrun/minimax/minimax-m3",
-    "blockrun/moonshot/kimi-k3",
+    "blockrun/moonshot/kimi-k3.1-pro",
     "blockrun/qwen/qwen3.7-max",
     "blockrun/deepseek/deepseek-v4-pro",
     "blockrun/free/nemotron-3.5-lightning",
@@ -190,10 +190,8 @@ def test_curated_picker_catalog_orders_featured_models():
     assert free_tail == [
         "blockrun/free/nemotron-3.5-lightning",
         "blockrun/free/laguna-xs-2.1",
-        "blockrun/free/north-mini-code",
         "blockrun/free/nemotron-3-nano-omni-30b-a3b-reasoning",
         "blockrun/free/nemotron-3-ultra-550b",
-        "blockrun/free/llama-3.2-11b-vision",
     ]
     # Retired models must not reappear in the picker. Append here on every
     # catalog retirement so a bad merge can't resurrect them.
@@ -242,6 +240,15 @@ def test_curated_picker_catalog_orders_featured_models():
         "blockrun/free/nemotron-3-nano-30b",
         # Retired (hidden) in the live BlockRun catalog by 2026-10-02.
         "blockrun/tencent/hy3",
+        # Not in the live BlockRun catalog on 2026-12-16; all but Argon are
+        # gone from top-models.json too.
+        "blockrun/google/gemini-3.5-flash",
+        "blockrun/google/gemini-4-argon",
+        "blockrun/moonshot/kimi-k3",
+        "blockrun/xiaomi/mimo-v2.5",
+        "blockrun/xiaomi/mimo-v2.5-pro",
+        "blockrun/free/north-mini-code",
+        "blockrun/free/llama-3.2-11b-vision",
     })
     assert not set(chat_models) & retired_models
 
