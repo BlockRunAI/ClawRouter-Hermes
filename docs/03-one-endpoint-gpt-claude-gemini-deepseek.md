@@ -74,10 +74,10 @@ blockrun/openai/gpt-6-astra
 blockrun/google/gemini-3.1-pro
 blockrun/xai/grok-4.7
 blockrun/minimax/minimax-m3
-blockrun/moonshot/kimi-k3
+blockrun/moonshot/kimi-k3.1-pro
 blockrun/deepseek/deepseek-v4-pro
 blockrun/free/nemotron-3.5-lightning
-…72 curated entries (<!-- br:models.chatVisible@live -->90<!-- /br:models.chatVisible@live --> models via the gateway)
+…67 curated entries (<!-- br:models.chatVisible@live -->90<!-- /br:models.chatVisible@live --> models via the gateway)
 ```
 
 Set the model to `blockrun/auto` and the gateway's router picks a model per request
